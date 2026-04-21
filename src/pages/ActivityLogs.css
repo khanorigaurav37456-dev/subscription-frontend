@@ -1,0 +1,49 @@
+.logs-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.logs-header {
+  margin-bottom: 24px;
+}
+
+.logs-header h2 {
+  font-size: 32px;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.logs-header p {
+  color: #6b7280;
+}
+
+.logs-table {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.logs-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.logs-table th {
+  background: linear-gradient(90deg, #6366f1, #7c3aed);
+  color: white;
+  padding: 16px;
+  text-align: left;
+}
+
+.logs-table td {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.logs-loading {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+}
